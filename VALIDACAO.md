@@ -1,6 +1,6 @@
 # Validação da prévia da entrada e dos temas (anotação 111)
 
-Base oficial: Dagda Capital 1.4.3.1, `financas/main` em `da0c0f9384d36d0a7e900b2649336761a526bca4`. Fonte desta compilação: branch `previa-entrada-temas`, commit `13a617b`. O site oficial não foi publicado nem alterado.
+Base oficial: Dagda Capital 1.4.3.1, `financas/main` em `da0c0f9384d36d0a7e900b2649336761a526bca4`. Fonte desta compilação: branch `previa-entrada-temas`, commit `9a2b653`. O site oficial não foi publicado nem alterado.
 
 - Build da prévia concluído.
 - Testes unitários de instalação e backup Google: 23 passaram.
@@ -14,5 +14,5 @@ Base oficial: Dagda Capital 1.4.3.1, `financas/main` em `da0c0f9384d36d0a7e900b2
   - O código de recuperação pendente fecha a folha e mantém o atalho escolhido.
   - O foco entra na folha e volta ao botão de origem.
   - A assinatura fica em uma linha em 320 e 360 px.
-  - O contraste AA passa nas cinco paletas, em claro e escuro.
+  - O contraste AA passa nas quatro paletas, em claro e escuro.
 - Não testado: biometria real, Google real, aparelhos físicos e leitor de tela.
