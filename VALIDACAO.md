@@ -1,6 +1,6 @@
 # Validação da prévia da entrada e dos temas (anotação 111)
 
-Base oficial: Dagda Capital 1.4.3.1, `financas/main` em `da0c0f9384d36d0a7e900b2649336761a526bca4`. Fonte desta compilação: branch `previa-entrada-temas`, commit `61a8d5f`. O site oficial não foi publicado nem alterado.
+Base oficial: Dagda Capital 1.4.3.1, `financas/main` em `da0c0f9384d36d0a7e900b2649336761a526bca4`. Fonte desta compilação: branch `previa-entrada-temas`, commit `fdf5e74`. O site oficial não foi publicado nem alterado.
 
 - Build da prévia concluído.
 - Testes unitários de instalação e backup Google: 23 passaram.

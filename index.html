@@ -29,6 +29,11 @@
         document.documentElement.setAttribute('data-theme', claro ? 'light' : 'dark');
         var p = localStorage.getItem(pre + 'sf:paleta');
         if (p && p !== 'padrao') document.documentElement.setAttribute('data-paleta', p);
+        // Animações escolhidas no app (Perfil), aplicadas já na entrada; na prévia também por ?movimento=normal|reduzido.
+        if (qs.get('movimento')) localStorage.setItem(pre + 'sf:movimento', qs.get('movimento'));
+        var mv = localStorage.getItem(pre + 'sf:movimento');
+        if (mv === 'reduzido') document.documentElement.setAttribute('data-reduzir-movimento', '1');
+        else if (mv === 'normal') document.documentElement.setAttribute('data-reduzir-movimento', '0');
       } catch (e) {}
     </script>
     <style>
@@ -58,7 +63,7 @@
     </script>
   <style>#faixa-previa{position:relative;z-index:10000;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:center;padding:10px;background:#25223c;color:#fff;font:14px system-ui}#faixa-previa button{padding:8px 12px;border:1px solid #8882aa;border-radius:10px;background:#36314f;color:#fff;cursor:pointer}#faixa-previa button:disabled{opacity:.6}</style>
     <style>#app { height: calc(100% - var(--altura-faixa-previa, 0px)); }</style>
-    <script type="module" crossorigin src="./assets/index-CCibsqoE.js"></script>
+    <script type="module" crossorigin src="./assets/index-Ck4jdOxZ.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/preload-helper-CmsKOCeN.js">
   </head>
   <body>
