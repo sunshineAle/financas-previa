@@ -1,11 +1,12 @@
 {
-  "base_versao": "1.4",
-  "base_commit": "60a0482a4cb158c35b501817fb640cbdf58ea3a2",
+  "base_versao": "1.4.3.1",
+  "base_commit": "da0c0f9384d36d0a7e900b2649336761a526bca4",
+  "fonte_branch": "previa-entrada-temas",
+  "fonte_commit": "13a617b",
   "anotacoes": [
-    103,
-    104
+    111
   ],
   "ambiente": "prévia de homologação",
-  "revisao": "movimentacao-propria-e-a-revisar",
-  "versao": "1.4.1"
+  "revisao": "entrada-e-temas",
+  "versao": "entrada e temas (111)"
 }
