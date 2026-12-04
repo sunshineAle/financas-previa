@@ -16,3 +16,6 @@ Base oficial: Dagda Capital 1.4.3.1, `financas/main` em `da0c0f9384d36d0a7e900b2
   - A assinatura fica em uma linha em 320 e 360 px.
   - O contraste AA passa nas quatro paletas, em claro e escuro.
 - Não testado: biometria real, Google real, aparelhos físicos e leitor de tela.
+
+## Aparência unificada (04/12/2026)
+- Perfil › Aparência: um bloco só. Claro / Escuro / Auto no canto do título; cores (Padrão, Violeta, Caldeirão, Sereno) em cartões logo abaixo, com marca no escolhido. Sem os rótulos Tema e Cores.
